@@ -1,0 +1,25 @@
+$font-stack: Helvetica, sans-serif;
+$primary-color: #333;
+
+body {
+  font: 100% $font-stack;
+  color: $primary-color;
+}
+.header-container{
+    display: flex;
+}
+.nav-container{
+    margin: auto 0 auto auto;
+}
+.nav-container a{
+    margin-left: 40px;
+    font-size: 24px;
+    text-decoration: none;
+    color: #000;
+}
+.nav-container a:hover{
+    text-decoration:underline;
+}
+.logo{
+    height: 60px;
+}
