@@ -5,7 +5,7 @@ body {
   font-family: "Montserrat";
   color: $primary-color;
 }
-.header-container{
+header{
     display: flex;
 }
 .nav-container{
@@ -40,4 +40,17 @@ body {
     margin-bottom: 150px;
     text-decoration:underline;
     color: black;
+}
+footer{
+    background-color: black;
+    color: white;
+    width: 100vw;
+    position: absolute;
+    left: 0;
+}
+footer img{
+    margin-top: 50px;
+}
+footer p{
+    padding-bottom: 30px;
 }

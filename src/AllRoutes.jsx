@@ -5,7 +5,7 @@ import Accueil from './pages/Accueil/'
 import Apropos from './pages/Apropos/'
 import Error from './components/Error'
 import Header from './components/Header'
-
+import Footer from './components/Footer'
 function AllRoutes(){
   return (<div>
     <Router>
@@ -15,6 +15,7 @@ function AllRoutes(){
         <Route path="/" element={<Accueil />} />
         <Route path="/apropos" element={<Apropos />} />
       </Routes>
+    <Footer />
     </Router>
   </div>
 
