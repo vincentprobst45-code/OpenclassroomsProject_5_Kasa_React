@@ -1,6 +1,5 @@
 import { Link } from 'react-router-dom'
 import logo from '../assets/LOGO.png'
-import  '../styles.scss'
 
 function Header(){
     return (<div className="header-container">

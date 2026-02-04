@@ -1,8 +1,8 @@
-$font-stack: Helvetica, sans-serif;
-$primary-color: #333;
+$primary-color: #FF6060;
 
 body {
-  font: 100% $font-stack;
+//   font: 100% $font-stack;
+  font-family: "Montserrat";
   color: $primary-color;
 }
 .header-container{
@@ -16,10 +16,28 @@ body {
     font-size: 24px;
     text-decoration: none;
     color: #000;
+    font-weight: 500;
 }
 .nav-container a:hover{
     text-decoration:underline;
 }
 .logo{
     height: 60px;
+}
+.error404{
+    font-size:288px;
+    font-weight: 700;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.error404message{
+    font-weight: 500;
+    font-size: 36px;
+}
+.link-underline{
+    display: block;
+    margin-top: 150px;
+    margin-bottom: 150px;
+    text-decoration:underline;
+    color: black;
 }
