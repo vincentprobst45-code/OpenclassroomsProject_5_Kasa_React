@@ -6,6 +6,7 @@ import Apropos from './pages/Apropos/'
 import Error from './components/Error'
 import Header from './components/Header'
 import Footer from './components/Footer'
+
 function AllRoutes(){
   return (<div>
     <Router>
