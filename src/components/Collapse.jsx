@@ -1,0 +1,38 @@
+import '../css/collapse.scss'
+
+function triggerCollapse(e)
+{
+    const descriptionContainer = e.parentNode.parentNode.querySelector(".collapse-description-container")
+    if(e.style.animation.includes('rotateArrow'))
+    {
+        e.style.animation = 'ReverseArrow .2s linear forwards'
+        descriptionContainer.classList.add("collapse-description-container-close")
+        descriptionContainer.classList.remove("collapse-description-container-open")
+        descriptionContainer.firstChild.classList.add("collapse-description-p-close")
+        descriptionContainer.firstChild.classList.remove("collapse-description-p-open")
+    }
+    else{
+        e.style.animation = 'rotateArrow .2s  linear forwards'
+        descriptionContainer.classList.add("collapse-description-container-open")
+        descriptionContainer.classList.remove("collapse-description-container-close")
+        descriptionContainer.firstChild.classList.add("collapse-description-p-open")
+        descriptionContainer.firstChild.classList.remove("collapse-description-p-close")
+    }
+}
+
+function Collapse(props) {
+    const {title,description} = props
+
+    return(<div className="collapse-container">
+        <div className="collapse-title-container">
+            <p>{title}</p>
+            <i className="fa-solid fa-angle-down" onClick={(e) => triggerCollapse(e.target)}></i>
+        </div>
+        <div class="collapse-description-wrapper">
+            <div class="collapse-description-container">
+                <p>{description}</p>
+            </div>
+        </div>
+    </div>)
+}
+export default Collapse
