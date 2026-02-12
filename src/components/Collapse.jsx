@@ -23,13 +23,13 @@ function triggerCollapse(e)
 function Collapse(props) {
     const {title,description} = props
 
-    return(<div className="collapse-container">
+    return(<div data-title={title} className="collapse-container">
         <div className="collapse-title-container">
             <p>{title}</p>
             <i className="fa-solid fa-angle-down" onClick={(e) => triggerCollapse(e.target)}></i>
         </div>
-        <div class="collapse-description-wrapper">
-            <div class="collapse-description-container">
+        <div className="collapse-description-wrapper">
+            <div className="collapse-description-container">
                 <p>{description}</p>
             </div>
         </div>

@@ -1,0 +1,82 @@
+$primary-color: #FF6060;
+.page-logement{
+    .annonce-flex-container-1{
+        display: flex;
+    }
+    .annonce-flex-container-2{
+        display: flex;
+        margin-top: .5em;
+    }
+    .annonce-flex-container-2 p{
+        margin-left: auto;
+    }
+    .annonce-title-description-container{
+        flex: 60%;
+    }
+    .annonce-host-container{
+        margin-left: auto;
+        display: flex;
+        gap:10px
+    }
+    .annonce-host-name{
+        width: min-content;
+        font-size: 18px;
+        font-weight: 500;
+        line-height: 143%;
+        text-align: right;
+    }
+    .annonce-host-picture{
+        border-radius: 50px;
+        height: 80px;
+    }
+    .annonce-title{
+        color: $primary-color;
+        font-size: 36px;
+        font-weight: 500;
+        text-align: left;
+        margin: 0;
+    }
+    .annonce-location{
+        color: black;
+        font-size: 18px;
+        font-weight: 500;
+        text-align: left;
+        margin-top: .2em;
+    }
+    .tags-container{
+        display: flex;
+        gap:20px
+    }
+    .rating-container{
+        margin-left: auto;
+    }
+    // .carousel-container{
+    //     height: 200px;
+    //     width: 200xp;
+    //     background-color: #FF6060;
+    // }
+    .logement-collapses-container{
+        display: flex;
+        justify-content: space-between;
+        margin-top: 1.5em;
+        margin-bottom: 2em;
+    }
+    .logement-collapses-container .collapse-container{
+        flex: 50%;
+    }
+    .logement-collapses-container .collapse-title-container{
+        margin: 0;
+        width: 95%;
+    }
+    .logement-collapses-container .collapse-description-wrapper{
+        width: 95%;
+        margin: 0;
+    }
+    [data-title="Équipements"] {
+        position: relative;
+        left:2.5%;
+    }
+    .carousel-container{
+        margin-bottom: 1em;
+    }
+}

@@ -101,6 +101,9 @@ footer p{
     -moz-box-sizing: border-box;    /* Firefox, other Gecko */
     box-sizing: border-box;         /* Opera/IE 8+ */
 }
+.cards-container a{
+    text-decoration: none;
+}
 .cards-container img{
     object-fit: cover;
     height: 240px;

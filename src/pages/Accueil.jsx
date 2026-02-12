@@ -10,7 +10,7 @@ function makeCards(){
 
     for (let i = 0; i< annonces.length ; i++)
     {
-        cardComponents.push(<Card titre={annonces[i].title} imgSrc={annonces[i].cover} />)
+        cardComponents.push(<Card key={annonces[i].id} id={annonces[i].id} titre={annonces[i].title} imgSrc={annonces[i].cover} />)
     }
 
     return cardComponents;
@@ -29,3 +29,4 @@ function Accueil(){
     </div>)
 }
 export default Accueil
+

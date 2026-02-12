@@ -9,7 +9,7 @@ $primary-color: #FF6060;
     padding: .5em 1em;
     background-color: $primary-color;
     display: flex;
-    border-radius: 5px;
+    border-radius: 10px;
     -webkit-box-sizing: border-box; /* Safari/Chrome, other WebKit */
     -moz-box-sizing: border-box;    /* Firefox, other Gecko */
     box-sizing: border-box;         /* Opera/IE 8+ */
@@ -43,12 +43,14 @@ $primary-color: #FF6060;
   to {transform: rotate(180deg)}
 }
 .collapse-description-wrapper{
+    width: 85%;
+    margin: auto;
 }
 .collapse-description-container{
    transition: max-height 200ms ease-in;
     max-height: 0px;
-    width: 85%;
-    margin: auto;
+    // width: 85%;
+    //margin: auto;
     overflow: hidden;
     background-color: #f6f6f6;
     display: flex;
@@ -56,7 +58,7 @@ $primary-color: #FF6060;
     // position: absolute;
 }
 .collapse-description-container-open{
-    max-height: 100px;
+    max-height: 400px;
 }
 .collapse-description-container-close{
     max-height: 0px;

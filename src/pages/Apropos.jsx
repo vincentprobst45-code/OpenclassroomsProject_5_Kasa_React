@@ -10,7 +10,7 @@ function makeCollapses(collapses){
 
     for (let i = 0; i< collapses.length ; i++)
     {
-        collapsesComponents.push(<Collapse title={collapses[i].title} description={collapses[i].description} />)
+        collapsesComponents.push(<Collapse key={collapses[i].title} title={collapses[i].title} description={collapses[i].description} />)
     }
 
     return collapsesComponents;
