@@ -1,7 +1,8 @@
 $primary-color: #FF6060;
 .page-logement{
-    .annonce-flex-container-1{
+    .annonce-container{
         display: flex;
+        justify-content: space-between;
     }
     .annonce-flex-container-2{
         display: flex;
@@ -10,8 +11,11 @@ $primary-color: #FF6060;
     .annonce-flex-container-2 p{
         margin-left: auto;
     }
-    .annonce-title-description-container{
-        flex: 60%;
+    .annonce-title-description-tags-container{
+        flex-basis: 80%;
+    }
+    .annonce-host-tags-container{
+        position: relative;
     }
     .annonce-host-container{
         margin-left: auto;
@@ -45,10 +49,15 @@ $primary-color: #FF6060;
     }
     .tags-container{
         display: flex;
-        gap:20px
+        gap:20px;
+        flex-wrap:wrap;
     }
     .rating-container{
         margin-left: auto;
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        width: max-content;
     }
     // .carousel-container{
     //     height: 200px;
@@ -78,5 +87,48 @@ $primary-color: #FF6060;
     }
     .carousel-container{
         margin-bottom: 1em;
+    }
+
+
+    
+    @media screen and (max-width: 1023px) {
+        .annonce-title-description-tags-container{
+            flex-basis: 70%;
+        }
+    }
+    @media screen and (max-width: 767px) {
+        .annonce-title{
+            font-size: 18px;
+        }
+        .logement-collapses-container{
+            display: block;
+            margin-top: 0;
+        }
+        [data-title="Équipements"] {
+            position: static;
+            margin-top: 1em;
+        }
+        .annonce-container{
+            display: block;
+        }
+        .rating-container{
+            position: static;
+            margin:0;
+            margin-bottom: 20px;
+        }
+        .annonce-host-tags-container{
+            display: flex;
+            flex-direction: row-reverse;
+            justify-content: space-between;
+            align-items: end;
+            margin-top: .5em;
+        }
+        .logement-collapses-container .collapse-title-container{
+            width: 100%;
+        }
+        .logement-collapses-container .collapse-description-wrapper{
+            width: 100%;
+        }
+        
     }
 }

@@ -12,21 +12,14 @@ import Footer from './components/Footer'
 
 
 function AllRoutes(){
-  return (<div>
-    <Router>
-    <Header />
-      <Routes>
-        <Route path="*" element={<Error />} />
-        <Route path="/" element={<Accueil />} />
-        <Route path="/apropos" element={<Apropos />} />
-        <Route path="/logement/:id/" element={<Logement />} />
-        {/* <Route path="/logement/" element={<React.Suspense fallback={<div>Loading...</div>}><Logement /></React.Suspense>} /> */}
-        {/* <Route path="/logement/:id/" element={<React.Suspense fallback={<div>Loading...</div>}><Logement /></React.Suspense>} /> */}
-      </Routes>
-    <Footer />
-    </Router>
-  </div>
-
-    )
+  return (
+        <Routes>
+            <Route path="*" element={<Error />} />
+            <Route path="/" element={<Accueil />} />
+            <Route path="/apropos" element={<Apropos />} />
+            <Route path="/logement/:id/" element={<Logement />} />
+            {/* <Route path="/logement/:id/" element={<React.Suspense fallback={<div>Loading...</div>}><Logement /></React.Suspense>} /> */}
+        </Routes>
+)
 }
 export default AllRoutes

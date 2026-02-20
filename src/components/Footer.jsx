@@ -1,5 +1,6 @@
 
 import logoWhite from '../assets/logo-white.png'
+import '../css/footer.scss'
 
 function Footer(){
     return(<footer>

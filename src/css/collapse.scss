@@ -81,7 +81,14 @@ $primary-color: #FF6060;
 .collapse-description-p-close{
     // transform: translateY(-100px) !important;
 }
-
+@media screen and (max-width: 1023px) {
+    .collapse-title-container{
+        width: 100%;
+    }
+    .collapse-description-wrapper{
+        width: 100%;
+    }
+}
 // @keyframes displayCollapseDescriptionContainer {
 // //   from {
 // //     display:none;

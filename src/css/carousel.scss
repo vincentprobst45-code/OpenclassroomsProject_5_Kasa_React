@@ -23,7 +23,7 @@
   }
   li {
     list-style-type: none;
-    background-color: #eeeeee;
+    background-color: white;
     border: 1px solid #dddddd;
     // padding: 20px;
 
@@ -39,7 +39,7 @@
       height: 0;
   }
   li:nth-child(even) {
-    background-color: cyan;
+    background-color: white;
   }
   ul {
     overflow-x: scroll;
@@ -145,4 +145,23 @@
     bottom: calc(anchor(top) - 250px);
   }
 
+  @media screen and (max-width: 767px) {
+    ul {
+      height: 255px;
+    }
+    ul i{
+      font-size: 60px;
+    }
+    .left{
+      transform: rotate(90deg);
+      right: calc(anchor(left) - 60px);
+      bottom: calc(anchor(top) - 160px);
+
+    }
+    .right{
+      transform: rotate(-90deg);
+      left: calc(anchor(right) - 60px);
+      bottom: calc(anchor(top) - 160px);
+    }
+  }
 }

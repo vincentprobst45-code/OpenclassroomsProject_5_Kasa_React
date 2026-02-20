@@ -38,19 +38,21 @@ function Logement(){
     
     return(<div className="page-logement">
         <Carousel pictures={currentAnnonce.pictures}/>
-        <div className="annonce-flex-container-1">
-            <div className="annonce-title-description-container">
+        <div className="annonce-container">
+            <div className="annonce-title-description-tags-container">
                 <p className="annonce-title">{currentAnnonce.title}</p>
                 <p className="annonce-location">{currentAnnonce.location}</p>
+                <div className="tags-container">{tags}</div>
             </div>
-            <div className="annonce-host-container">
-                <p className="annonce-host-name">{currentAnnonce.host.name}</p>
-                <img className="annonce-host-picture" src={currentAnnonce.host.picture} />
+            <div className="annonce-host-tags-container">
+                <div className="annonce-host-container">
+                    <p className="annonce-host-name">{currentAnnonce.host.name}</p>
+                    <img className="annonce-host-picture" src={currentAnnonce.host.picture} />
+                </div>
+                <Rating rating={currentAnnonce.rating} />
             </div>
         </div>
         <div className="annonce-flex-container-2">
-            <div className="tags-container">{tags}</div>
-            <Rating rating={currentAnnonce.rating} />
         </div>
         <div className="logement-collapses-container">
             <Collapse title ="Description" description={currentAnnonce.description}/>
